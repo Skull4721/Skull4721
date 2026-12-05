@@ -1,42 +1,33 @@
-Hi, I'm Skull4721 👋
+## Hi, I'm Joseph 👋
 
-Professional truck driver moving into IT support and software.
+**Professional truck driver moving into IT support and software.**
 
 I've spent years on the road as a CDL driver, and I build tools that solve problems I've actually run into, both behind the wheel and at the help desk.
 
-🎓 Working toward a Bachelor's in Computer Science, starting with an Associate's (University of the People)
-📜 Google IT Support Professional Certificate
-🛠️ Hands-on IT support experience in a veterinary emergency hospital
-🚛 Building software for truck drivers, by a truck driver
-🔧 Projects
-🚛 Driver Toolkit · Try it live
+- 🎓 Working toward a Bachelor's in Computer Science, starting with an Associate's (University of the People)
+- 📜 Google IT Support Professional Certificate
+- 🛠️ Hands-on IT support experience in a veterinary emergency hospital (PCs, printers, Wi-Fi, clinic software)
+- 🚚 Building software for truck drivers, by a truck driver
 
-Free, phone-friendly tools for truck drivers, built with Python and Streamlit.
+---
 
-⚖️ Scale Ticket Check: snap a photo of a CAT scale ticket. OCR reads the steer, drive, trailer, and gross weights, flags any overweight axle, and suggests how far to slide the tandems or fifth wheel. It also catches misread numbers.
-💰 Load Calculator: shows what a load really pays after deadhead and fuel, with a clear "worth it" or "below your minimum" against your own rate.
-Logic kept separate from the screens, with 16 automated tests (pytest)
-🔜 Next: Hours-of-Service planner, trip planner, and truck parking finder
-🏠 Home Network Monitor
+### 🚀 Projects
 
-A Raspberry Pi that monitors my home network and the devices on it.
+| Project | What it does | Built with |
+|---|---|---|
+| **[Fleet DVIR](https://github.com/Skull4721/fleet-dvir)** | Replaces paper truck inspection reports. A failed safety-critical item opens a repair work order and blocks the truck from dispatch until a mechanic signs off. Role-based access and an audit log the database won't let anyone edit. | Python, FastAPI, PostgreSQL, React, Docker |
+| **[Detention Analytics](https://github.com/Skull4721/detention-analytics)** | Turns raw GPS pings into dock arrival and departure times, applies each customer's contract terms, and shows how much detention pay goes unbilled. Data-quality tests stop bad data before it reaches the dashboard. | Python, pandas, SQL, dbt, PostgreSQL, Streamlit |
+| **[Reefer Cold-Chain Monitor](https://github.com/Skull4721/reefer-cold-chain-monitor)** | Watches refrigerated trailer temperatures in real time and texts or emails an alert before a load spoils. Serverless on AWS, with all infrastructure written as code. | Python, AWS (Lambda, SQS, DynamoDB, SNS), Terraform, React |
+| **[Driver Toolkit](https://github.com/Skull4721/driver-toolkit)** | Free phone-friendly tools for drivers: a load profitability calculator and a scale ticket scanner that reads CAT scale tickets from a photo and flags overweight axles. **Live and in use.** | Python, Streamlit, OCR |
+| **[Home Network Monitor](https://github.com/Skull4721/home-network-monitor)** | Monitors my apartment's internet around the clock: outage log, response times, new-device alerts, and phone notifications. | Python, SQLite, Streamlit |
 
-🗺️ Up Next
-Project	What it does	Skills
-🎫 Help Desk Ticket System	Submit, assign, and track IT support tickets	Web development, databases
-🚦 Carrier Safety Checkup	Looks up a trucking company's safety record	APIs, data handling
-💻 Tech & Tools
+Every project has automated tests that run on GitHub Actions with each push.
 
-Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image
+---
 
-IT Support: troubleshooting PCs and printers, Wi-Fi and network issues, user accounts and logins, line-of-business software
+### 🧰 Tech I use
 
-🎓 Education
-
-B.S. Computer Science (in progress) A.S. Computer Science (in progress, University of the People) Google IT Support Professional Certificate
-
-🤝 Experience
-
-IT Support (on-site), Veterinary Emergency Hospital Kept a 24/7 clinic running: PCs, printers, Wi-Fi and network drops, clinic software, X-ray workstations, and login issues, often under time pressure.
-
-CDL-A Truck Driver Long-haul and local routes. Planning, logistics, compliance, and staying calm when things go sideways.
+**Languages:** Python · SQL · JavaScript
+**Frameworks & tools:** React · FastAPI · Streamlit · pandas · dbt · pytest
+**Cloud & infrastructure:** AWS · Terraform · Docker · GitHub Actions · Linux
+**Databases:** PostgreSQL · SQLite · DynamoDB
