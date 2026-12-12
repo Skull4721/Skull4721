@@ -7,7 +7,6 @@ I've spent years on the road as a CDL driver, and I build tools that solve probl
 - 🎓 Working toward a Bachelor's in Computer Science, starting with an Associate's (University of the People)
 - 📜 Google IT Support Professional Certificate
 - 🛠️ Hands-on IT support experience in a veterinary emergency hospital (PCs, printers, Wi-Fi, clinic software)
-- 🚚 Building software for truck drivers, by a truck driver
 
 ---
 
